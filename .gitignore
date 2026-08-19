@@ -1,19 +1,6 @@
 # ──────────────────────────────────────────────
 # Model & binary artifacts  (DO NOT commit)
 # ──────────────────────────────────────────────
-artifacts/
-*.joblib
-*.pkl
-*.pickle
-*.h5
-*.hdf5
-*.pt
-*.pth
-*.onnx
-*.so
-*.dll
-*.dylib
-*.bin
 # Treelite compiled models
 *.dylib
 *.lib
